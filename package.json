@@ -1,0 +1,17 @@
+{
+  "name": "winter-prism-dock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pilot a pair of linked satellites into the same northern dock before the thrusters run out.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/prism-dock/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/prism-dock/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py prism-dock"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
